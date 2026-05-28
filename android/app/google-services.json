@@ -1,0 +1,106 @@
+{
+  "project_info": {
+    "project_number": "673785743388",
+    "project_id": "phasemobile",
+    "storage_bucket": "phasemobile.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:673785743388:android:417377d65a45306a81f7d9",
+        "android_client_info": {
+          "package_name": "com.example.test"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "673785743388-gqe07fhpvj3qureig4jesartikfici14.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.test",
+            "certificate_hash": "456e1a6488f4604522c057a79f40ca5126857b7b"
+          }
+        },
+        {
+          "client_id": "673785743388-56qoeh8k8cggqghrd3456icj6cim39r3.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBq-WREt2m5ur0TBNbv_9gSNTcI9wHGUsY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "673785743388-56qoeh8k8cggqghrd3456icj6cim39r3.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "673785743388-suln5m431cf5sonftgrrkvq3rnb1ful5.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.phase.mobile"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:673785743388:android:86b7b2f820c94a5a81f7d9",
+        "android_client_info": {
+          "package_name": "com.phase.mobile"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "673785743388-loht4ev7grsiuqjrfqf50so6ltv34lba.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.phase.mobile",
+            "certificate_hash": "456e1a6488f4604522c057a79f40ca5126857b7b"
+          }
+        },
+        {
+          "client_id": "673785743388-qj6lr4epknnl18dl8pgfl3c53pi09k78.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.phase.mobile",
+            "certificate_hash": "6570a7fcb8be052e6dba086e4c3525bbc8747eb1"
+          }
+        },
+        {
+          "client_id": "673785743388-56qoeh8k8cggqghrd3456icj6cim39r3.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBq-WREt2m5ur0TBNbv_9gSNTcI9wHGUsY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "673785743388-56qoeh8k8cggqghrd3456icj6cim39r3.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "673785743388-suln5m431cf5sonftgrrkvq3rnb1ful5.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.phase.mobile"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
